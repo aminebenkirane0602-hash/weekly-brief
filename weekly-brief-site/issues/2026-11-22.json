@@ -1,0 +1,253 @@
+{
+  "date": "2026-11-22",
+  "dives": [
+    {
+      "numbers": "S&P **6,910.39** (-8.6%), Nasdaq **22,617.73** (-10.0%), Dow **48,147.33** (-8.0%), Russell 2000 -7.5% (AP, The Closing Print). VIX closed at **35.89** (The Closing Print); Reuters had it near 37. Equal-weight S&P fell only about 2% on Friday versus 3.7% for the main index.",
+      "really": "Several things hit at once: the Nvidia investigations, a software rout on Tuesday, hawkish Fed minutes on Wednesday and Anthropic's debut reversing on Thursday. The gap between the equal-weight and cap-weighted indexes shows this is mainly a mega-cap tech unwind rather than a broad economic scare, and Treasuries rallied.",
+      "title": "The AI trade breaks: S&P 500 in correction",
+      "watch": "Whether Nvidia's board answers Treasury Secretary Bessent's 10-day request, Huang's expected testimony to lawmakers on **Dec 1**, holiday-shortened trading next week, and whether the Fed still hikes on **Dec 9** into falling markets.",
+      "what": "US stocks fell every day of the week. The S&P 500 lost 8.6% and closed more than 10% below its Oct 6 record, the usual definition of a correction. The Nasdaq fell 10% and is now down 2.7% for the year.",
+      "why": "The selloff was concentrated in the AI supply chain: chips, memory, data-center builders and some power names like Bloom Energy (down 15% Friday). After two weeks of mixed signals, this is the first week the market priced real doubt about the AI buildout's financing and leadership."
+    },
+    {
+      "numbers": "Revenue **$115.8B** (+103%), data center **$107.6B** (+110%), gross margin **74.8%**. Q4 guidance **$130B** ± 3%, gross margin 71–72%. Adjusted EPS $2.68 vs $2.47 expected (StockAnalysis; Constellation Research reports $2.70). Fiscal 2028 revenue growth outlook raised to about **75%**. Stock -22.9% on the week to **$125.53**.",
+      "really": "The investigations are reported, not confirmed by the SEC, which does not comment. The Justice and Commerce departments did confirm an investigation into Megaspeed, a Singapore firm suspected of diverting Nvidia chips to China. California AG Rob Bonta said his office is looking into it but has announced no action.",
+      "title": "Nvidia: record numbers, rising legal risk",
+      "watch": "Any SEC or company statement, the CEO search, Huang's **Dec 1** testimony, and whether hyperscalers keep their 2027 capex plans.",
+      "what": "Nvidia's first results without Jensen Huang beat forecasts. Interim CEO Colette Kress called it \"business as usual\" and said Vera Rubin is off to an explosive start. The same day, the WSJ reported an SEC civil probe into whether Nvidia's disclosures misled investors, and on Friday Reuters reported SEC enforcement staff are examining its accounting.",
+      "why": "Nvidia is the single largest driver of AI capital spending and of index returns. A disclosure or accounting question turns a leadership scandal into a question about the numbers themselves, which is why the stock fell after a beat."
+    },
+    {
+      "numbers": "Base offering about **$81.3B**, plus a **$26B** private placement from Nvidia, Google, AMD, Microsoft and others. Q3 revenue **$17B** vs $1.4B a year earlier (TechRepublic). Net loss of **$104B** over nine months (Fox Business). Long-term commitments of about **$900.9B** through 2045. Founders keep 50.1% of voting power.",
+      "really": "The shares still sit about 7% above the IPO price, so IPO buyers are ahead, but the 20% drop from the opening print shows how quickly sentiment turned. Valuation figures differ widely (about $1.5 trillion per NPR and Fox, $2 trillion per Al Jazeera) because sources use different share counts.",
+      "title": "Anthropic's record IPO meets a falling market",
+      "watch": "Trading once insider sales allowed on day one (up to 315 million shares) are absorbed, first earnings as a public company, and whether OpenAI's own listing plans shift.",
+      "what": "Anthropic priced its IPO at $83 on Nov 18, above the $70–78 range, and upsized it to 980 million shares. It began trading on Nasdaq on Nov 19 at $111.50, closed the day at $97.17 and fell to $88.91 on Friday.",
+      "why": "It is the largest IPO in US history, ahead of SpaceX's $75 billion listing in June, and the first public test of what investors will pay for a frontier AI lab. Its debut day coincided with a 1,100-point Dow reversal."
+    },
+    {
+      "angle": "If the bill becomes law, developers with shovel-ready gas, transmission and storage projects (NextEra Energy Resources, AES, Invenergy, Brookfield) gain the most from permit certainty, and the data-center cost-sharing rules shape how KKR- or Brookfield-backed projects get priced. Asking how a firm would underwrite a project if data centers must bring their own generation is a sharp interview question.",
+      "numbers": "Senate vote **62–33**, with 15 Democrats in favor; the procedural vote on Nov 9 was 73–25. The monitor estimates nearly **$30B** in added capacity costs and a **40%+** rise in wholesale cost per MWh in 2026 so far. Enverus counts **172 GW** of large loads in PJM, of which only 28.5 GW is under construction.",
+      "really": "The House is uncertain: Speaker Johnson says he has the votes, Minority Leader Jeffries wants changes, and the session ends in December. Trump said he will not approve wind turbines even as he backed the bill, so its benefit for wind is in doubt. Claims that it would boost wind, solar and storage come from supporters.",
+      "title": "Senate passes permitting reform as PJM costs draw fire",
+      "watch": "A House vote before the session ends, PJM's response to the monitor, the Dec 11 government funding deadline, and FERC follow-up on large-load interconnection.",
+      "what": "The Senate passed the Bipartisan American Affordability and Jobs Act 62–33 on Nov 19. The roughly 500-page bill, negotiated with the White House, sets deadlines for environmental reviews, limits revoking permits for projects already operating or under construction, and requires data centers to pay billions toward grid costs.",
+      "why": "Slow permitting and interconnection are the main bottlenecks for new transmission, gas plants and renewables. At the same time, PJM's independent market monitor said data-center demand has already raised capacity costs for every customer, which is the political pressure behind making data centers pay."
+    }
+  ],
+  "headline": "The AI trade cracked: the S&P 500 fell 8.6% into a correction as Nvidia dropped 23% on reported SEC scrutiny despite record earnings, Anthropic's record IPO faded after day one, and the Senate passed a landmark permitting bill.",
+  "learn": {
+    "paras": [
+      "Grid operators like PJM run two kinds of markets. The energy market pays power plants for the electricity they actually produce each hour. The **capacity market** pays plants simply to be available years ahead, so there is enough supply on the hottest or coldest day. PJM holds auctions that set a price per megawatt-day of promised availability, and that cost is spread across every customer's bill.",
+      "When a grid operator adds forecast data-center load to its plans, it needs more capacity, so auction prices rise. PJM's 2028/29 auction cleared at its **$325/MW-day cap**. That is why the market monitor says data centers have raised costs for all customers, including households that see no benefit from the new load. If the forecasts are padded by speculative projects, as Constellation's CEO argued last week, customers may be paying for capacity that is never used.",
+      "The fixes on the table shift costs onto the new load: requiring data centers to bring their own generation, charging them directly for grid upgrades (as the Senate permitting bill would), or excluding uncommitted load from the forecast. For developers and investors, these rules decide whether new plants earn money from a broad capacity market or from bilateral contracts with tech companies, which changes how projects are financed and valued."
+    ],
+    "title": "Capacity markets, and who pays when data centers arrive"
+  },
+  "note": "Commodity, VIX and 10-year levels differ slightly by source (Brent settlement, gold and bitcoin especially); the SEC's Nvidia inquiries are media reports the SEC has not confirmed; Anthropic's valuation varies with share basis; the APEC outcomes come mainly from China's readout; whether the Nasdaq formally entered a correction is disputed. A personal summary, not investment advice.",
+  "number": 3,
+  "other": [
+    "**Fed speakers:** San Francisco Fed President Mary Daly said further hikes may be needed, and Governor Lisa Cook said policy is not yet providing enough restraint.",
+    "**Software stocks** were hit Tuesday, taking about 850 points off the Dow; Intuit fell 12.8% Friday after cutting its Credit Karma outlook.",
+    "**Global Payments** jumped about 10% Friday on a report that GTCR may bid about $50 billion for it.",
+    "**OPEC+** is auditing members' production capacity to set quotas from 2027 (OilPrice, citing Reuters); the group meets **Nov 29**.",
+    "**US crude inventories** rose 3.4 million barrels to 417.8 million in the week to Nov 13 (EIA).",
+    "**Government funding** still expires **Dec 11**; UBS expects another short-term extension into 2027, with Iran-war defense funding the main sticking point.",
+    "**Trump** said he is in no rush to decide on Iran, while Israeli Prime Minister Netanyahu was reported to be urging a short joint military campaign."
+  ],
+  "published": "Nov 22, 2026",
+  "remember": {
+    "names": [
+      "**Colette Kress**: Nvidia's interim CEO, who led her first earnings call on Nov 17",
+      "**Rob Bonta**: California attorney general looking into possible Nvidia chip diversion to China",
+      "**Monitoring Analytics**: PJM's independent market monitor, which says data centers have added nearly $30B in capacity costs"
+    ],
+    "numbers": [
+      "**-8.6%** S&P 500 weekly loss; the index is in correction, more than 10% below its Oct 6 record",
+      "**$115.8B** Nvidia quarterly revenue, up 103%, even as the stock fell 23% on the week",
+      "**62–33** Senate vote passing the energy permitting overhaul"
+    ],
+    "questions": [
+      "If AI equities stay in correction, does that slow hyperscaler capex and the power contracts that energy developers are counting on, or are those contracts locked in?",
+      "Should data centers pay for their own generation and grid upgrades, and how would that change the economics for independent power producers that sell into capacity markets?"
+    ]
+  },
+  "skim": [
+    {
+      "body": "The S&P fell **8.6%**, the Nasdaq **10.0%** and the Dow **8.0%** (AP). Friday was the S&P's seventh straight decline, its longest losing streak since February 2020 (STL.News citing Reuters). Only consumer staples rose on Friday.",
+      "head": "Seven straight losing days for the S&P 500",
+      "topic": "Markets"
+    },
+    {
+      "body": "On Friday Nvidia fell **14%**, Micron **13.9%**, AMD **13.3%** and Broadcom **12.2%**, with semiconductors down about 11% (The Closing Print, CappNotes). AMD and Broadcom gave back much of the prior week's 18–19% gains.",
+      "head": "Chips lead the rout",
+      "topic": "Markets"
+    },
+    {
+      "body": "Data center revenue was **$107.6 billion**, up 110%, and Nvidia raised its buyback by **$150 billion**. Q4 guidance of **$130 billion** assumes no China data center sales. The board said it does not intend to reinstate Jensen Huang, who posted that he would return if asked.",
+      "head": "Nvidia's first quarter after Huang",
+      "topic": "Tech"
+    },
+    {
+      "body": "The IPO sold **980 million** shares at $83, above the $70–78 range, plus a **$26 billion** private placement at the same price. Shares closed day one at **$97.17** (+17%) and fell 8.5% Friday to **$88.91**. Reported valuations range from about $1.5 trillion to $2 trillion depending on the share count used.",
+      "head": "Anthropic lists as ANT",
+      "topic": "Tech"
+    },
+    {
+      "body": "Minutes of the Oct 27–28 meeting showed nearly all officials expect further increases (Trading Economics). Governor Waller again floated a **half-point** move. Futures price a quarter-point hike at the **Dec 8–9** meeting with odds above 90%.",
+      "head": "Fed minutes point to more hikes",
+      "topic": "Economy"
+    },
+    {
+      "body": "The 10-year Treasury yield fell to about **4.92%** from 5.15%, a drop of roughly 23 basis points (The Closing Print); Trading Economics put Friday near 4.95%. Investors bought Treasuries as a safe haven even with a December hike expected.",
+      "head": "Bonds rally as stocks fall",
+      "topic": "Markets"
+    },
+    {
+      "body": "October retail sales rose **0.2%**, matching forecasts, after 0.8% in September. Excluding autos they rose **0.6%**. Gas averaged a record $4.31 a gallon in October, which props up the nominal figure.",
+      "head": "Retail sales slow but hold up",
+      "topic": "Economy"
+    },
+    {
+      "body": "Gold fell about **9%** on the week to roughly $3,515–3,540, a 14-month low. Bitcoin fell below **$60,000** for the first time since July, to about $59,000. Both are trading as risk assets, not hedges.",
+      "head": "Gold and bitcoin sink with stocks",
+      "topic": "Markets"
+    },
+    {
+      "body": "Brent settled at **$92.57**, down about 3.4%, and WTI at **$83.98**, down about 5% (CappNotes, OpenOutcry). Tanker attacks in Hormuz continue, but Energy Secretary Chris Wright said Hormuz oil flows have reached record levels and the IEA projects a surplus this quarter.",
+      "head": "Brent's third straight weekly loss",
+      "topic": "Energy"
+    },
+    {
+      "body": "Monitoring Analytics said PJM wholesale power costs per MWh were up more than **40%** in the first nine months of 2026, and that counting data centers in the capacity market added nearly **$30 billion** in capacity costs. It wants data centers to bring their own generation.",
+      "head": "PJM's market monitor: ratepayers not protected",
+      "topic": "AI power"
+    },
+    {
+      "body": "Trump and Xi met at APEC on Nov 18–19, and a Xi–Trump–Putin trilateral was held on Nov 19. China's readout says the sides will draft an action plan for \"stable and constructive\" ties, and Xi warned on Taiwan. USTR Greer said there is **no deal yet** on extending the trade truce.",
+      "head": "Trump, Xi and Putin meet in Shenzhen",
+      "topic": "Geopolitics"
+    },
+    {
+      "body": "The bill passed **62–33** on Nov 19, with 15 Democrats in favor. It sets deadlines on environmental reviews and limits agencies' power to revoke permits for projects already built or under way. Trump praised it while saying he will not approve wind turbines.",
+      "head": "Permitting bill passes the Senate",
+      "topic": "Politics"
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP via Yakima Herald: indexes Nov 20",
+      "url": "https://www.yakimaherald.com/news/nation_and_world/business/how-major-us-stock-indexes-fared-friday-11-20-2026/article_963ce6d2-85a3-5fd6-981d-e60b72a58fbb.html"
+    },
+    {
+      "label": "The Closing Print: weekly summary",
+      "url": "https://www.theclosingprint.net/2026/11/post-market-and-weekly-summary-2026-11-20/"
+    },
+    {
+      "label": "STL.News: weekly update",
+      "url": "https://www.stl.news/u-s-stock-market-weekly-update-ending-nov-20-2026/"
+    },
+    {
+      "label": "CappNotes: Friday close",
+      "url": "https://cappnotes.substack.com/p/closing-look-friday-november-20-2026"
+    },
+    {
+      "label": "OpenOutcry: weekly wrap",
+      "url": "https://openoutcrytrade.substack.com/p/weekly-market-wrap-up-and-look-ahead-1aa"
+    },
+    {
+      "label": "Wisevoter: correction",
+      "url": "https://wisevoter.com/world/us/2026/11/22/dow-sp-500-nasdaq-enter-correction-worst-week"
+    },
+    {
+      "label": "Constellation Research: Nvidia Q3",
+      "url": "https://www.constellationr.com/insights/news/nvidia-posts-strong-q3-ups-q4-fiscal-2028-outlook-amid-huang-resignation"
+    },
+    {
+      "label": "StockAnalysis: Nvidia earnings",
+      "url": "https://stockanalysis.com/news/nvda-q3-fy2027-earnings-beat/"
+    },
+    {
+      "label": "Inc.: Nvidia without Huang",
+      "url": "https://www.inc.com/melissa-angell/nvidias-earnings-shows-the-ai-race-must-go-on-without-jensen-huang/91437489"
+    },
+    {
+      "label": "InvestmentNews: SEC probe and California AG",
+      "url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-mulls-action/269054"
+    },
+    {
+      "label": "PYMNTS: SEC investigating Nvidia",
+      "url": "https://pymnts.com/legal/2026/sec-investigating-whether-nvidia-misled-investors"
+    },
+    {
+      "label": "Al Jazeera: Anthropic debut",
+      "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"
+    },
+    {
+      "label": "TechRepublic: Anthropic IPO",
+      "url": "https://www.techrepublic.com/article/news-anthropic-ipo-nasdaq-trading-debut/"
+    },
+    {
+      "label": "Fox Business: Anthropic IPO",
+      "url": "https://www.foxbusiness.com/markets/anthropic-begins-trading-nasdaq-record-breaking-ipo"
+    },
+    {
+      "label": "NPR via STLPR: Anthropic IPO",
+      "url": "https://www.stlpr.org/npr/2026-11-19/investors-scramble-for-a-piece-of-ai-giant-anthropic-in-blockbuster-ipo"
+    },
+    {
+      "label": "Trading Economics: 10-year yield",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/601580"
+    },
+    {
+      "label": "CryptoTicker: gold, bitcoin, minutes",
+      "url": "https://cryptoticker.io/en/crypto-news-gold-price-drops-3-percent-bitcoin/"
+    },
+    {
+      "label": "StockAnalysis: October retail sales",
+      "url": "https://stockanalysis.com/news/us-retail-sales-rise-october-2026/"
+    },
+    {
+      "label": "Energy Connects/Bloomberg: Senate passes permitting bill",
+      "url": "https://www.energyconnects.com/news/renewables/2026/november/senate-passes-landmark-bill-to-overhaul-us-energy-permitting/"
+    },
+    {
+      "label": "Inside Climate News: permitting bill",
+      "url": "https://insideclimatenews.org/?p=116018"
+    },
+    {
+      "label": "Energy Central: PJM market monitor",
+      "url": "https://www.energycentral.com/energy-biz/post/news-pjm-has-failed-to-protect-ratepayers-from-data-center-driven-r60lvHqr51VqXoZ"
+    },
+    {
+      "label": "Enverus: PJM large-load pipeline",
+      "url": "https://www.enverus.com/blog/pjms-large-load-pipeline-is-running-ahead-of-construction/"
+    },
+    {
+      "label": "Modo Energy: PJM load forecast",
+      "url": "https://modoenergy.com/research/pjm-data-centers-load-forecast-november-2026"
+    },
+    {
+      "label": "OilPrice: Brent and Hormuz",
+      "url": "https://oilprice.com/Energy/Energy-General/Brent-Stuck-Near-93-as-Hormuz-Tanker-Attacks-Offset-Gulf-Export-Surge.html"
+    },
+    {
+      "label": "Newsquawk: Xi–Trump readout",
+      "url": "https://www.newsquawk.com/headlines/chinese-president-xi-to-us-president-trump-says-the-us-must-insist-on-doing-the-right-thing-in-regard-to-taiwan-to-avoid-major-setback-in-china-us-relations"
+    },
+    {
+      "label": "CNY Central: APEC trilateral",
+      "url": "https://cnycentral.com/news/nation-world/photos-trump-xi-putin-sit-down-historic-3-way-talks-trilateral-meeting-nuclear-china-russia-united-states-apec-summit-world-leaders-economy-russia-ukraine-iran-war"
+    },
+    {
+      "label": "UBS: Washington Weekly",
+      "url": "https://www.ubs.com/us/en/wealth-management/washington-weekly/2026/washington-weekly-13-november.html"
+    }
+  ],
+  "top3": [
+    "**The S&P 500 entered a correction in its worst week in more than 18 months.** It fell **8.6%** to 6,910.39, more than 10% below its Oct 6 record (AP). The Nasdaq lost **10.0%** and turned negative for 2026, and the Dow fell **8.0%**. Friday alone took 3.7% off the S&P as chip stocks fell about 11%, and the VIX fear gauge closed near **36**, its highest since late March.",
+    "**Nvidia beat on earnings, then lost 23% on the week anyway.** Revenue was a record **$115.8 billion** (up 103%) and guidance of $130 billion topped forecasts. But the Wall Street Journal reported an SEC civil probe into whether Nvidia misled investors, California's attorney general said \"red flags\" were raised about chips reaching China, and Friday's reports of SEC staff examining its accounting sent the stock down 14% to $125.53.",
+    "**Anthropic's record IPO opened hot and cooled fast, and the Senate passed a permitting overhaul.** Anthropic priced at **$83**, raising about $81 billion in the largest US IPO ever, opened at $111.50 and closed Friday at $88.91. On Thursday the Senate passed a bipartisan energy permitting bill **62–33**, which would make data centers pay billions toward grid costs; the House is uncertain."
+  ],
+  "weekLabel": "Week of Nov 16–22, 2026"
+}

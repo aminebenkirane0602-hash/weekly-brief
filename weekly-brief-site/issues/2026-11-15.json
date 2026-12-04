@@ -1,0 +1,250 @@
+{
+  "date": "2026-11-15",
+  "dives": [
+    {
+      "numbers": "Shares fell **12.75%** on the week and were down more than **14%** at one point Thursday (Al Jazeera). Market value fell below **$4 trillion** for the first time since July 2025. Huang owns about **3.6%** of the company.",
+      "really": "Nvidia's release gives no reason. Reports from the New York Times, Reuters and others describe relationships with employees and a board inquiry into whether Huang was targeted by a foreign intelligence effort; those are media reports, and the board earlier said it had no reason to believe national security was compromised. The FBI, Congress and the company are all reported to be investigating, and a shareholder lawsuit has been filed.",
+      "title": "Nvidia loses the founder who built it",
+      "watch": "**Q3 results on Tue Nov 17** (1:20 p.m. PT), whether demand guidance holds, Huang's reported agreement to testify to Congress, and the permanent CEO search.",
+      "what": "On Nov 12 Nvidia said Jensen Huang had resigned as president, CEO and board member, effective immediately. CFO Colette Kress is interim CEO while keeping the CFO job, and former Synopsys CEO Harvey C. Jones became the company's first board chair. The board will consider internal and external candidates.",
+      "why": "Nvidia supplies most of the chips behind the AI buildout and is one of the largest weights in the S&P 500. Its leadership, China export policy and Tuesday's earnings now carry more uncertainty than at any point in the AI boom."
+    },
+    {
+      "numbers": "10-year yield about **5.15%** (+29 bp). Fed funds range **3.75–4.00%**. Futures after the PPI report: about **91%** odds of a quarter-point hike and **9%** of a half-point (Investomine, citing CME FedWatch). Gold fell about **4.6%** and bitcoin about **10%** on the week.",
+      "really": "Headline inflation cooled only because energy cooled; core goods, services and food did not. Stocks rose anyway, mostly on Monday's rebound, so equity investors are not yet pricing the bond market's message.",
+      "title": "Hot inflation sends yields to 5% territory and a December hike looks certain",
+      "watch": "Fed Chair Kevin Warsh's remarks, the Dec 8–9 FOMC decision, and November CPI on **Dec 10**, the day after the meeting.",
+      "what": "October consumer prices rose 0.4% against 0.3% expected, and core prices 0.3% against 0.2%. Wholesale prices were up 6.5% from a year earlier. Fed Governor Waller said a half-point hike should be on the table for the Dec 8–9 meeting.",
+      "why": "A rate hike after a September increase means borrowing costs keep rising into 2027. The 10-year yield sets the price of mortgages, corporate debt and the long-term project finance that power plants and grid buildouts rely on."
+    },
+    {
+      "angle": "This is the core debate in any NextEra, AES, Brookfield or KKR conversation: who holds contracted megawatts versus queue positions. Asking how a firm screens real data-center load from speculative requests is a strong interview question.",
+      "numbers": "Constellation Q3 adjusted EPS **$5.06** vs $3.04, 2026 guidance raised to **$12.50–12.80**, stock **+10.5%** on Nov 9 (Business News Today). It says it has contracted **8,500+ MW** into the 2040s. Vistra's 2027 EBITDA guidance is **$7.7–8.5B**. BNEF counts **181 GW** of planned data-center gas capacity versus turbine assembly capacity of about **67 GW** a year in 2025.",
+      "really": "The message from power producers is that queue numbers were padded with duplicate or speculative requests, but signed contracts are real and long-dated. Dominguez said demand for uncontracted power is broader than AI.",
+      "title": "AI power demand: a forecast haircut, not a collapse",
+      "watch": "PJM's next steps on large-load rules after FERC's October order, Texas PUC large-load rules due by December, and Constellation's $715M purchase of a 609 MW gas plant in Rhode Island from Shell.",
+      "what": "Constellation's CEO Joe Dominguez said on the Nov 9 earnings call that utilities and grid operators did a poor job counting real data centers, producing a \"massive overestimation\" (as transcribed by TIKR). Vistra's CEO said load queues were \"overstated across the country\" on Nov 6. Both companies still raised their outlooks.",
+      "why": "Grid operators plan new plants and capacity auctions around these forecasts. If speculative requests are inflating them, prices and buildouts could be lower than feared, while contracted, real projects keep their value."
+    },
+    {
+      "angle": "Siemens Energy and GE Vernova are on your target list, and €74B of gas services backlog (per fourweekmba's summary) means years of execution work. Questions about delivery slots, reservation fees and grid equipment margins will land well.",
+      "numbers": "Revenue **€44.2B** (+15.5% comparable). Orders +18.8%, book-to-bill **1.54**. Backlog a record **€164B**. Profit margin **12.4%** vs 6.0%. Gas Services orders **+45.9%**, US orders **+70.8%**. Dividend **€2.30** vs €0.70. Fiscal 2030 target margin **20–22%**.",
+      "really": "Shares had fallen about 36% from their April record on data-center worries (The Edge), and the payout is partly meant to reassure investors. A widely shared claim that under 10% of the backlog is tied to data centers could not be verified.",
+      "title": "Siemens Energy posts a record year on gas turbines and grids",
+      "watch": "Whether GE Vernova's pricing and slot commentary matches, the planned separation of the Transformation of Industry unit, and gas supply limits BNEF flags for 2028 onward.",
+      "what": "On Nov 11 Siemens Energy reported fiscal 2026 results with record orders, a doubled profit margin and a wind unit back to break-even. It more than tripled its dividend and added a buyback of up to €9 billion through fiscal 2030.",
+      "why": "It is one of three big gas turbine makers alongside GE Vernova and Mitsubishi Heavy, so its order book is a direct read on the AI and electrification buildout. The company says data-center customers are more than a quarter of its gas services sales (The Edge)."
+    }
+  ],
+  "headline": "Jensen Huang resigned as Nvidia's CEO, hotter October inflation pushed the 10-year yield above 5.15% and locked in a December Fed hike, and stocks still recovered about 2.5% after last week's AI rout.",
+  "learn": {
+    "paras": [
+      "The **10-year Treasury yield** is what the US government pays to borrow for ten years. It acts as the base rate for long-term money: mortgages, corporate bonds and project loans are priced as the Treasury yield plus a spread for extra risk. When inflation surprises upward, investors demand a higher yield to protect their purchasing power, and they expect the Fed to keep raising short-term rates.",
+      "Infrastructure assets such as power plants, transmission lines and contracted solar farms behave a bit like bonds. They produce steady cash flows for 20 or 30 years. Investors value them by **discounting** those future cash flows, and the discount rate starts from the risk-free yield. When the 10-year moves from about 4.9% to about 5.15%, as it did this week, the present value of a long contract falls even if nothing about the plant changes.",
+      "That is why rising yields hit utilities and infrastructure funds even when power demand is strong. Developers with contracts that adjust for inflation, or that sell power at rising market prices, are better protected. For funds like Brookfield or KKR Infrastructure, the cost of debt matters too: higher rates squeeze the gap between what an asset earns and what it costs to finance."
+    ],
+    "title": "Why a 5% 10-year yield matters for infrastructure"
+  },
+  "note": "Market figures come from weekly wraps and differ slightly by source (VIX, bitcoin and gold especially); Anthropic's valuation ranges from $1.2T to $1.4T depending on price and share basis; Iranian and Houthi attack reports are claims, and several Nvidia details are media reports rather than company statements; Cisco and Applied Materials results could not be verified. A personal summary, not investment advice.",
+  "number": 2,
+  "other": [
+    "**Nvidia chips and China:** a Reuters report that a Chinese university with military ties bought H200 chips despite a US blacklist drew calls in Congress for tighter export controls.",
+    "**Gas prices:** the national average fell below **$4 a gallon** on Nov 9 (GasBuddy), a relief after the midterm cost-of-living backlash.",
+    "**Energy** was the best S&P sector of the week (about +5%) and is up about 48% this year on a total-return basis (The Glass Desk).",
+    "**OPEC+** meets on **Nov 29** to set 2027 output policy.",
+    "**Jobless claims** rose 9,000 to 200,000 and existing-home sales fell 5.5%, as higher mortgage rates bite.",
+    "**Georgia's midterm** gave Democrats control of the Public Service Commission, which regulates Georgia Power, for the first time in two decades.",
+    "**A Microsoft 365 outage** hit Outlook and other services on Friday; Microsoft apologized."
+  ],
+  "published": "Nov 15, 2026",
+  "remember": {
+    "names": [
+      "**Colette Kress**: Nvidia's CFO, now interim CEO",
+      "**Harvey C. Jones**: former Synopsys CEO, Nvidia's first-ever board chair",
+      "**Joe Dominguez**: Constellation CEO who called data-center forecasts a \"massive overestimation\""
+    ],
+    "numbers": [
+      "**~5.15%** 10-year Treasury yield, up about 29 bp on the week",
+      "**€164B** Siemens Energy's record order backlog",
+      "**181 GW** of gas plants planned for data centers worldwide (BNEF), 165 GW in the US"
+    ],
+    "questions": [
+      "If load forecasts were inflated by speculative requests, which developers lose more: those holding queue positions or those holding signed contracts?",
+      "With the 10-year above 5%, how much does a higher discount rate offset the earnings growth that Siemens Energy and Constellation are reporting?"
+    ]
+  },
+  "skim": [
+    {
+      "body": "The S&P 500 rose **2.51%** to 7,561.67, the Nasdaq **2.27%** to 25,136.27 and the Dow **2.07%** to 52,347.55. Most of the gain came Monday, when the S&P jumped 2.35%; the index then slipped Thursday and Friday.",
+      "head": "Stocks bounce back",
+      "topic": "Markets"
+    },
+    {
+      "body": "AMD gained **18.9%** and Broadcom **18.2%** on the week, while Nvidia fell **12.75%** to $162.85 after its CEO's exit. CoreWeave rose about 14.5% after beating revenue forecasts and raising its 2026 outlook.",
+      "head": "Chips split: AMD and Broadcom up, Nvidia down",
+      "topic": "Markets"
+    },
+    {
+      "body": "Prices rose **0.4%** in October and core prices **0.3%**, the third straight month at that pace. There is no year-over-year figure this month because the government did not collect October 2025 prices during last year's shutdown.",
+      "head": "October CPI beats forecasts",
+      "topic": "Economy"
+    },
+    {
+      "body": "The producer price index rose 0.3% in October, slightly below forecasts, but was up **6.5%** from a year earlier, the largest gain since November 2022.",
+      "head": "Wholesale inflation at a 4-year high",
+      "topic": "Economy"
+    },
+    {
+      "body": "The 10-year Treasury yield ended near **5.15%**, up about 29 basis points and higher every day of the week. The 2-year rose about 37 basis points to 4.88%.",
+      "head": "10-year yield tops 5.15%",
+      "topic": "Markets"
+    },
+    {
+      "body": "Governor Christopher Waller said a **half-point** hike \"should be considered\" in December if core inflation runs around 0.3%. Dallas Fed President Lorie Logan said at least two more quarter-point hikes are needed. The range is now 3.75–4.00%.",
+      "head": "Fed hawks get louder",
+      "topic": "Economy"
+    },
+    {
+      "body": "Anthropic plans to sell **825 million** shares at $70–78 on Nasdaq under the ticker ANT, plus a **$26 billion** private placement from Nvidia, Google, AMD, Microsoft, Broadcom, Micron and TSMC. Renaissance Capital puts the midpoint value at about $1.2 trillion; trading is expected around Nov 19.",
+      "head": "Anthropic sets IPO terms",
+      "topic": "Tech"
+    },
+    {
+      "body": "Brent settled at **$95.84** on Friday, down about 2.5% on the week, after touching $91.49 on Tuesday, its lowest close since August. WTI settled at $88.56. The IEA said the oil market will be in surplus this quarter for the first time since the war began.",
+      "head": "Brent posts a second weekly loss",
+      "topic": "Energy"
+    },
+    {
+      "body": "Trump posted on Nov 12 that \"We don't need a deal with Iran\" and that the blockade stays. Iran's military **claimed** four tanker explosions Thursday and three mine strikes Saturday; the US military reportedly disputes the mine claims. Verisk Maplecroft counted **36** confirmed attacks on ships in October, the most of any month since the war began.",
+      "head": "Hormuz talks stall, attacks continue",
+      "topic": "Geopolitics"
+    },
+    {
+      "body": "BloombergNEF counts **181 GW** of planned gas-fired capacity for data centers, **165 GW** of it in the US, though 84 GW has no start date and not all will be built. It sees US gas supply constraints starting around 2028.",
+      "head": "181 GW of gas plants planned for data centers",
+      "topic": "AI power"
+    },
+    {
+      "body": "Beijing kept its extra **24%** tariff on US goods suspended for two more months (a 10% tariff stays) and extended other pauses to Jan 10, 2027 (Reuters). Trump and Xi are expected to meet at the APEC summit in Shenzhen on **Nov 18–19**.",
+      "head": "China extends the trade truce",
+      "topic": "Geopolitics"
+    },
+    {
+      "body": "Government funding runs out **Dec 11**, and another short-term extension is expected (NPR). A bipartisan permitting overhaul will likely wait for the new Democratic-controlled Congress in January.",
+      "head": "Lame-duck Congress faces a Dec 11 deadline",
+      "topic": "Politics"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NVIDIA: CEO transition release",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/"
+    },
+    {
+      "label": "Al Jazeera: Huang resigns",
+      "url": "https://www.aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo"
+    },
+    {
+      "label": "Al Jazeera: who is Colette Kress",
+      "url": "https://www.aljazeera.com/news/2026/11/12/why-did-nvidia-ceo-jensen-huang-resign-and-who-is-colette-kress"
+    },
+    {
+      "label": "Fox News: AI live blog Nov 11",
+      "url": "https://www.foxnews.com/live-news/ai-news-china-super-intelligence-safety-11-11-26.amp"
+    },
+    {
+      "label": "The Glass Desk weekly review",
+      "url": "https://theglassdesk.substack.com/p/weekly-market-review-nov-13-2026"
+    },
+    {
+      "label": "Investomine weekly report",
+      "url": "https://investomine.substack.com/p/weekly-market-report13-november-2026"
+    },
+    {
+      "label": "Vista Partners weekly summary",
+      "url": "https://vistapglobal.com/weekly-stock-market-summary-november-13-2026-nasdaq-slides-as-inflation-and-ai-risks-shape-wall-street-ant-eprx-googl-gs-modd-msft-nvda-ser-spcx/"
+    },
+    {
+      "label": "StockAnalysis: October CPI",
+      "url": "https://stockanalysis.com/news/us-cpi-rises-october-2026/"
+    },
+    {
+      "label": "ABC7: October CPI",
+      "url": "https://abc7news.com/story/consumer-prices-increased-04-october-higher-expected/20029965/"
+    },
+    {
+      "label": "MPA: Waller and hike odds",
+      "url": "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-odds-hit-100-as-waller-floats-bigger-december-move/596880"
+    },
+    {
+      "label": "Constellation: Q3 results",
+      "url": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html"
+    },
+    {
+      "label": "Business News Today: Constellation stock",
+      "url": "https://business-news-today.com/constellation-energy-jumps-10-as-nuclear-expansion-starts-turning-ai-power-demand-into-earnings/"
+    },
+    {
+      "label": "TIKR: Constellation and Vistra calls",
+      "url": "https://www.tikr.com/blog/constellation-ceo-sounds-the-alarm-data-center-demand-was-a-massive-overestimation-its-nuclear-contracts-run-to-the-2040s"
+    },
+    {
+      "label": "Poland Insight: BNEF 181 GW",
+      "url": "https://polandinsight.com/data-centres-181-gw-gas-power-bloombergnef-88224/"
+    },
+    {
+      "label": "OilPrice: Siemens Energy dividend",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Siemens-Energy-More-Than-Triples-Dividend-After-Record-Year.html"
+    },
+    {
+      "label": "The Edge: Siemens Energy outlook",
+      "url": "https://theedgemalaysia.com/node/825314"
+    },
+    {
+      "label": "FourWeekMBA: Siemens Energy backlog",
+      "url": "https://fourweekmba.com/ai-siemens-energy-adds-9b-buyback-as-backlog-hits-164b-record/"
+    },
+    {
+      "label": "Renaissance Capital: Anthropic IPO terms",
+      "url": "https://www.renaissancecapital.com/IPO-Center/News/122657/anthropic-sets-terms-for-61-billion-ipo-targeting-a-1.2-trillion-market-cap"
+    },
+    {
+      "label": "TNW: Anthropic IPO",
+      "url": "https://thenextweb.com/news/anthropic-ipo-terms-1-4-trillion-valuation"
+    },
+    {
+      "label": "Rigzone/Bloomberg: crude Nov 13",
+      "url": "https://www.rigzone.com/news/wire/crude_fluctuates_as_iran_tensions_persist-13-nov-2026-185085-article/"
+    },
+    {
+      "label": "FinanceFeeds: Brent weekly",
+      "url": "https://financefeeds.com/brent-crude-oil-price-95-84-saturday-week-ahead-second-weekly-loss-bull-98-bear-91/"
+    },
+    {
+      "label": "FinanceFeeds: Hormuz mine claims",
+      "url": "https://financefeeds.com/brent-crude-oil-price-95-84-sunday-futures-open-week-ahead-iran-mine-claims-bull-98-bear-91/"
+    },
+    {
+      "label": "gCaptain/Reuters: China truce",
+      "url": "https://gcaptain.com/china-extends-us-trade-truce-by-two-months/"
+    },
+    {
+      "label": "Bower Group Asia: APEC preview",
+      "url": "https://bowergroupasia.com/what-businesses-should-watch-at-apec/"
+    },
+    {
+      "label": "OPB/NPR: lame-duck Congress",
+      "url": "https://opb.org/article/2026/11/09/congress-return-washington"
+    },
+    {
+      "label": "Value The Markets: utilities",
+      "url": "https://www.valuethemarkets.com/analysis/ai-power-demand-splits-utility-stocks-into-two-camps"
+    }
+  ],
+  "top3": [
+    "**Jensen Huang resigned as Nvidia's CEO, president and director on Nov 12, effective immediately.** CFO Colette Kress is interim CEO and Harvey C. Jones became Nvidia's first-ever board chair. Nvidia gave no reason; media reports tied the exit to his personal relationships and a possible foreign-intelligence angle. Shares fell 12.75% on the week.",
+    "**Inflation came in hot and bond yields jumped.** October CPI rose 0.4% (0.3% expected) and core 0.3% (0.2% expected). The 10-year Treasury yield rose about 29 basis points to roughly 5.15%, and futures put the odds of a December hike near 100%, with about 9% on a half-point move.",
+    "**The AI power story got a reality check, and a record.** Constellation's CEO said utilities and grid operators produced a \"massive overestimation\" of data centers, even as Constellation raised guidance. Siemens Energy reported a record €164 billion backlog and more than tripled its dividend."
+  ],
+  "weekLabel": "Week of Nov 9–15, 2026"
+}

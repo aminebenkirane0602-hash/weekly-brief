@@ -1,0 +1,230 @@
+{
+  "date": "2026-11-29",
+  "dives": [
+    {
+      "angle": "Higher rates raise the cost of capital for developers that finance projects with long-term debt, such as NextEra Energy Resources, AES and Brookfield. In interviews, it is worth asking how they protect returns on contracted projects when rates rise after a power-purchase price is fixed.",
+      "numbers": "Core PCE **3.3%** year over year; headline **3.8%**. Q3 GDP **4.3%**, revised from **3.4%**. CME FedWatch data, as reported by StockTwits, shows traders fully pricing **two hikes by March 2027** and about a **90%** chance of a third by mid-2027.",
+      "really": "Growth this strong usually means the Fed has room to tighten without causing a recession, and that is how markets are reading it. The risk is the mix in the Beige Book: consumers are already trading down while AI-related investment keeps the overall numbers high, so a hike may hit ordinary spending harder than the headline growth suggests.",
+      "title": "Strong growth, hot inflation: the Fed is set to raise rates",
+      "watch": "The Fed is in its quiet period from Nov 28 to Dec 10, so officials will not comment. The November jobs report and the Dec 8–9 meeting, including whether anyone pushes for 50 basis points, are next.",
+      "what": "Wednesday's data showed the economy grew at a 4.3% annual rate in the third quarter and that core inflation rose to 3.3% in October. The Beige Book said businesses expect both costs and prices to keep rising. Gov. Christopher Waller told CNBC on Nov 20 that inflation is \"headed in the wrong direction\" and said he would be open to a half-point hike.",
+      "why": "The Fed's target range is 3.75% to 4.00% (Investing.com). A hike rather than a cut makes borrowing more expensive for households, companies and governments, and it signals that the Fed sees inflation spreading beyond a few categories."
+    },
+    {
+      "numbers": "S&P 500 **+5.6%**, Nasdaq **+6.7%**, Russell 2000 **+6.5%** for the week (AP). Nvidia ended at **$150.49**, about **20%** above its Nov 20 close but about **26%** below its Oct 30 level of $204.64 (CEO Economy).",
+      "really": "This looks more like a broad relief rally than renewed faith in AI leaders. Analysts are split: Mizuho said Huang's return restores confidence in the AI trade, while Bank of America said reinstatement \"should not be confused with the end of scrutiny.\" Investors are spreading money into smaller and cheaper stocks rather than chasing the biggest names.",
+      "title": "The rebound week: a rally led by everything except Nvidia",
+      "watch": "Huang's congressional appearances on Dec 1 and Dec 3, Anthropic's MSCI index addition on Nov 30 and its first lockup expiry on Dec 15. A possible Nasdaq-100 entry for Anthropic, reported by Bloomberg, has not been confirmed by Nasdaq.",
+      "what": "Stocks recovered almost all of the previous week's sell-off. Monday's surge followed Jensen Huang's reinstatement at Nvidia, but Nvidia itself fell on Tuesday and Wednesday while memory chipmakers, small caps and value stocks kept rising. On Friday Micron gained 7.6% and Marvell 7.3%, while Nvidia added just 0.8%.",
+      "why": "The prior week, the Nasdaq had its worst weekly drop since March 2020. A full recovery in a week shows how quickly sentiment swings around a small number of AI names."
+    },
+    {
+      "angle": "Faster, clearer interconnection rules help developers such as NextEra, AES and Invenergy that sell power to data centers, but they also shift more grid cost into contract negotiations. Equipment demand stays strong: Siemens Energy reported a record €164 billion backlog earlier this month, about €15 billion of it in gas services tied to data centers.",
+      "numbers": "TVA charges about **$1.5 million per MW** of requested capacity above 5 MW, phased in through 2029. PJM projects **30 of 32 GW** of its peak growth through 2030 will come from data centers. On July 22, nearly **3.9 GW** of data centers dropped off the PJM grid at once and switched to backup generators, which is why PJM also wants new \"ride-through\" rules.",
+      "really": "Combined with the North Carolina and Alabama rules covered last week, a pattern is forming: data centers can get power, but they must commit for the long term and carry the risk of leaving early. That favors big, creditworthy tech companies and makes speculative sites harder to finance.",
+      "title": "Who pays for the grid that data centers need",
+      "watch": "FERC's ruling on PJM's cost plan (requested within 120 days) and on the ride-through rules (requested by Jan 15, 2027), plus the House vote on BAAJA.",
+      "what": "Three separate actions this week push the cost of serving data centers onto the data centers themselves. PJM, the largest US grid operator, asked FERC to make sites of 50 MW or more pay for the transmission upgrades they require and publish those costs online. TVA said its new tariff will bring in $1.7 billion from one unnamed data-center customer. And the BAAJA permitting bill, which includes similar cost-sharing rules, heads to a House procedural vote.",
+      "why": "Utilities and regulators are under pressure from rising household bills. If data centers cover their own upgrades, other customers are protected, but projects cost more and may move to places with cheaper or faster connections."
+    },
+    {
+      "numbers": "Combined rates would reach up to **20%** for China, **15%** for the EU, Japan and South Korea, **18%** for Indonesia and Malaysia, and **25%** for India, falling to **17%** if India finalizes a trade deal (SCMP).",
+      "really": "Tariffs are already showing up in costs: the Beige Book cited tariff-related expenses as a source of price pressure, and TVA warned of inflation and tariff pressures into 2027. New tariffs make the Fed's inflation problem slightly harder.",
+      "title": "New tariffs a week after the Shenzhen summit",
+      "watch": "China's formal response, the comment period and effective dates, and whether India moves to close a deal to get the lower rate.",
+      "what": "On Wednesday the US proposed additional tariffs on 14 economies, including China, after a Section 301 investigation into excess industrial capacity. The new duties would stack on the 10% to 12.5% tariffs imposed in July over forced labor.",
+      "why": "The proposal came only a week after Trump and Xi met in Shenzhen and agreed a trade truce, so it tests how durable that truce is. It also hits close allies such as the EU, Japan and South Korea, not just China."
+    }
+  ],
+  "headline": "Stocks had their best week since April 2025 even as hot inflation data locked in expectations for a Fed rate hike on Dec 9, while the fight over who pays for data-center power moved to FERC and the House.",
+  "learn": {
+    "paras": [
+      "A power plant, wind farm or transmission line costs almost everything up front and then earns money slowly over 20 to 30 years. Developers usually pay for most of that up-front cost with long-term debt and pay it back from the steady revenue the project earns. That makes the **cost of capital**, the interest on the debt plus the return investors demand, one of the biggest costs in the project, often more than fuel or maintenance for renewables.",
+      "Many projects lock in their revenue early through a **power purchase agreement (PPA)**, a long contract that fixes the price a buyer such as a utility or a tech company pays for the electricity. If rates rise between signing the PPA and borrowing the money, the revenue stays fixed while the financing cost goes up, so the project's return shrinks. As a simple illustration, an extra percentage point of interest on a large debt-financed project can wipe out a meaningful share of the profit the developer expected.",
+      "This is why energy developers watch the Fed closely and why many try to lock in financing or interest-rate hedges as soon as a contract is signed. It also explains why investors such as Brookfield and KKR favor contracts with creditworthy buyers: when money is more expensive, a reliable customer matters more. This week's expected rate hike, combined with new rules making data centers commit for longer, points in the same direction: long, secure contracts are becoming more valuable."
+    ],
+    "title": "Why rising interest rates hit power projects harder than most businesses"
+  },
+  "note": "Oil prices are left out because sources gave conflicting end-of-week figures, Hormuz tanker claims could not be verified this week, the October PCE year-over-year figures come from news reports rather than the government release, and several deal items are headline-level reports. A personal summary, not investment advice.",
+  "number": 5,
+  "other": [
+    "**KKR** could buy a majority stake in data-center developer **EdgeCore** for up to $10 billion (headline-level report, not confirmed).",
+    "**Applied Digital** signed a 150 MW, 18-year lease with an investment-grade hyperscaler and said its first 25 MW in Harwood, North Dakota is ready for service.",
+    "**Spain** ordered data centers to source 80% of their power from renewables, and Google plans a 1.2 GW site near Châteauroux, France (headline-level reports).",
+    "**The FCC** authorized SpaceX to deploy up to 1 million satellites for orbital AI data centers, according to CNN as summarized in an industry newsletter.",
+    "**TVA** said it has not yet decided whether to build the BWRX-300 small modular reactor at Clinch River, even though the NRC issued its construction permit.",
+    "**Vertex** fell 5.2% Friday after the FDA extended its review of povetacicept to Feb 28, 2027.",
+    "**Brazil's** President Lula named Bradesco chairman Luiz Carlos Trabuco Cappi as finance minister from 2027, and the main US-listed Brazil stock fund rose 9.8% Friday."
+  ],
+  "published": "Nov 29, 2026",
+  "remember": {
+    "names": [
+      "**Christopher Waller**: Fed governor who says inflation is spreading and is open to a half-point hike",
+      "**Mike Skaggs**: TVA CEO, whose new large-load tariff is bringing in data-center payments",
+      "**Section 301**: the US trade law used to justify the newly proposed tariffs on 14 economies"
+    ],
+    "numbers": [
+      "**5.6%**: the S&P 500's weekly gain, its biggest since April 2025",
+      "**3.3%**: October core PCE inflation, a three-year high",
+      "**30 of 32 GW**: data centers' share of PJM's projected peak demand growth through 2030"
+    ],
+    "questions": [
+      "If the Fed hikes rates while AI investment keeps GDP growth high, which suffers more: consumer spending or capital-heavy energy projects?",
+      "If data centers must pay for their own grid upgrades, does that slow AI build-out or simply shift it to regions with spare grid capacity?"
+    ]
+  },
+  "skim": [
+    {
+      "body": "The S&P 500 closed Friday at **7,297.49**, up **5.6%** on the week. The Nasdaq rose **6.7%** to 24,129.50, the Dow **5.5%** to 50,774.94 and the Russell 2000 **6.5%** (AP). Friday was a short session ending at 1pm ET.",
+      "head": "Best week in 19 months",
+      "topic": "Markets"
+    },
+    {
+      "body": "Nvidia closed Friday at **$150.49**, **8.8% below** its Monday close of $165.05 after falling 5.9% Tuesday and about 4% Wednesday. CNBC reports a closed-door House interview on **Dec 1** and a public Senate Banking hearing on **Dec 3**.",
+      "head": "Nvidia gives back most of Monday's jump",
+      "topic": "Tech"
+    },
+    {
+      "body": "ANT hit an intraday low of **$73.85** on Wednesday, then jumped **10.98%** Friday to **$91.88**, above the $83 IPO price. MSCI adds it to its global indexes at the close on **Nov 30**, and up to **303 million** locked-up shares can be sold from **Dec 15**.",
+      "head": "Anthropic climbs back above its IPO price",
+      "topic": "Markets"
+    },
+    {
+      "body": "The Commerce Department's second estimate put third-quarter GDP growth at a **4.3%** annual rate, up from **3.4%** in the first estimate. Corporate profits rose **$206 billion** in the quarter.",
+      "head": "Q3 growth revised up to 4.3%",
+      "topic": "Economy"
+    },
+    {
+      "body": "The PCE price index, the Fed's preferred inflation gauge, rose **3.8%** in the year to October. Core PCE, which excludes food and energy, rose **3.3%**, its highest in three years. Weekly jobless claims fell to **189,000**.",
+      "head": "Core inflation at a three-year high",
+      "topic": "Economy"
+    },
+    {
+      "body": "The Fed's regional survey found **8 of 12** districts growing at a slight to moderate pace. Consumers are trading down, while business investment is strong, driven by data centers, power generation and defense (Cleveland Fed).",
+      "head": "Beige Book: slow growth, sticky prices",
+      "topic": "Economy"
+    },
+    {
+      "body": "The 2-year Treasury yield rose **7 basis points** on the week to **4.72%**, while the 10-year was flat near **4.93%**. The gap between them narrowed to **0.22** percentage points, the smallest since February (StockTwits via Yahoo).",
+      "head": "Short-term yields rise on hike bets",
+      "topic": "Markets"
+    },
+    {
+      "body": "Gold futures briefly fell to **$3,425.2** on Wednesday, a 52-week low, then rose about **2.7%** Friday to near **$3,662**. Bitcoin traded near **$61,400** Friday, on track for its first weekly gain after seven straight losses, though US bitcoin ETFs saw about **$5.4 billion** of outflows in November.",
+      "head": "Gold and bitcoin bounce off lows",
+      "topic": "Markets"
+    },
+    {
+      "body": "Sunday's OPEC+ meeting ended without publishing **2027 production quotas**, deferring the decision to a **June 6, 2027** meeting. Reuters and CNBC report, citing delegates, that current targets stay in place for the first quarter. Iraq is disputing its capacity estimate.",
+      "head": "OPEC+ punts on 2027 output",
+      "topic": "Energy"
+    },
+    {
+      "body": "PJM's Nov 16 filing would make sites drawing **50 MW** or more pay for the transmission upgrades they need, and asks FERC to rule within **120 days**. Data centers account for **30 of the 32 GW** of peak demand growth PJM projects through 2030.",
+      "head": "PJM asks FERC to make data centers pay for upgrades",
+      "topic": "AI power"
+    },
+    {
+      "body": "A week after the Trump–Xi summit in Shenzhen, the US proposed new Section 301 tariffs over excess industrial capacity. Combined with July's duties, totals would reach up to **20%** for China, **15%** for the EU, Japan and South Korea, and **25%** for India (SCMP). This is a proposal, not yet in force.",
+      "head": "New US tariffs proposed on 14 economies",
+      "topic": "Geopolitics"
+    },
+    {
+      "body": "The House Rules Committee meets **Monday, Nov 30** on the Senate-passed BAAJA permitting bill. Some House Democrats, including **Rep. Mike Levin**, oppose it without changes, and any House amendment would send it back to the Senate.",
+      "head": "Permitting bill heads to the House floor",
+      "topic": "Politics"
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP via WRAL: index closes Nov 27",
+      "url": "https://www.wral.com/news/ap/04dab-how-major-us-stock-indexes-fared-friday-11-27-2026/"
+    },
+    {
+      "label": "Fox Business: best week in over a year",
+      "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+    },
+    {
+      "label": "StockTitan: Black Friday session",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026"
+    },
+    {
+      "label": "CEO Economy: Nvidia after Huang's return",
+      "url": "https://ceoeconomy.com/article/nvidia-huang-reinstated-shares-jump-31-percent-then-fade"
+    },
+    {
+      "label": "CEO Economy: Anthropic index calendar",
+      "url": "https://ceoeconomy.com/article/anthropic-shares-reclaim-ipo-price-index-inclusion-calendar"
+    },
+    {
+      "label": "BEA: Q3 GDP second estimate",
+      "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+    },
+    {
+      "label": "Repriced Risk: PCE and weekly data",
+      "url": "https://repricedrisk.substack.com/p/third-quarter-gdp-revised-up-to-43"
+    },
+    {
+      "label": "Investing.com via Yahoo: Beige Book",
+      "url": "https://finance.yahoo.com/economy/articles/fed-beige-book-shows-slight-211120530.html"
+    },
+    {
+      "label": "The National: Fed quiet period",
+      "url": "https://www.thenationalnews.com/business/economy/2026/11/29/us-fed-enters-quiet-period-as-policymakers-see-inflation-broadening/"
+    },
+    {
+      "label": "StockTwits via Yahoo: Treasury yields",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/weekly-spread-shaped-us-treasury-235226152.html"
+    },
+    {
+      "label": "KuCoin/CryptoTicker: gold and bitcoin",
+      "url": "https://www.kucoin.com/news/flash/gold-surges-2-7-to-3-662-as-bitcoin-holds-at-61-463"
+    },
+    {
+      "label": "Piq Markets: bitcoin weekly",
+      "url": "https://piqmarkets.com/story/bitcoin-trades-near-61-300-set-for-first-weekly-gain-in-eight-weeks"
+    },
+    {
+      "label": "FXStreet: commodities end of November",
+      "url": "https://www.fxstreet.com/analysis/gold-rebounds-oil-holds-85-and-crypto-tests-a-floor-how-november-ends-and-what-awaits-in-december-202611271019"
+    },
+    {
+      "label": "FinChannel: OPEC+ 2027 quotas",
+      "url": "https://finchannel.com/opec-leaves-2027-quotas-unpublished-as-capacity-talks-continue/143342/world-2/2026/11"
+    },
+    {
+      "label": "Traders Agency: OPEC+ defers decision",
+      "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+    },
+    {
+      "label": "Wisevoter: PJM data-center cost filing",
+      "url": "https://wisevoter.com/world/us/2026/11/26/pjm-asks-ferc-data-centers-pay-grid-upgrades"
+    },
+    {
+      "label": "Utility Dive: TVA large-load tariff",
+      "url": "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/"
+    },
+    {
+      "label": "Turbomachinery: Siemens Energy FY2026",
+      "url": "https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders"
+    },
+    {
+      "label": "Newsmax via Yahoo: House permitting vote",
+      "url": "https://www.yahoo.com/news/politics/articles/house-eyes-vote-energy-permitting-223400989.html"
+    },
+    {
+      "label": "SCMP: new US tariffs on 14 economies",
+      "url": "https://scmp.com/news/china/diplomacy/article/3375801/us-proposes-new-20-tariffs-china-week-after-trump-xi-summit"
+    },
+    {
+      "label": "Data Centre News: weekly roundup",
+      "url": "https://datacentrenews.substack.com/p/weekly-data-centre-news-27112026"
+    }
+  ],
+  "top3": [
+    "**The S&P 500 rose 5.6% in a holiday-shortened week**, its biggest weekly gain since April 2025 (AP), recovering from the prior week's sell-off. The Nasdaq gained 6.7% and the Dow closed at 50,774.94.",
+    "**Inflation is heading the wrong way and the Fed is expected to hike.** October's PCE index rose 3.8% from a year earlier and core PCE 3.3%, the highest in three years, while Q3 GDP was revised up to a 4.3% growth rate. Traders widely expect a quarter-point hike at the Dec 8–9 meeting.",
+    "**Data centers are being asked to pay for their own grid.** PJM asked FERC to make sites of 50 MW or more pay for the transmission upgrades they require, TVA disclosed $1.7 billion in payments due from one data-center customer under its new tariff, and the House Rules Committee takes up the BAAJA permitting bill on Monday."
+  ],
+  "weekLabel": "Week of Nov 23–29, 2026"
+}

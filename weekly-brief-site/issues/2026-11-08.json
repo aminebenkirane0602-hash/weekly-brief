@@ -1,0 +1,188 @@
+{
+  "date": "2026-11-08",
+  "dives": [
+    {
+      "numbers": "**251–268** projected Democratic House seats (CBS). **At least 54** Senate seats. **43** districts shifted to Democrats and two to Republicans in one CBS count. Democrats held 214 House seats going in.",
+      "really": "This was a cost-of-living election, and energy costs were at its center. Some of Thursday's tech selloff was blamed on fears of tougher AI regulation and data-center permitting, but no new law exists yet. That is investor sentiment, not policy.",
+      "title": "The midterm wave: gas prices did it, and energy policy is now in play",
+      "watch": "Leadership elections on **Nov 18–19**, final calls in Alaska and Mississippi, Trump's use of vetoes, and whether a bill to make data centers pay more for grid upgrades gains momentum in the new Congress.",
+      "what": "Democrats won both chambers on Nov 3, flipping more than 40 House seats and Senate seats in Texas, Ohio, North Carolina, Maine, Michigan and elsewhere. They also won governorships in Texas, Georgia and Ohio. Trump's approval was 38% in exit polls.",
+      "why": "Trump said the Iran war was a reason for the losses because it drove up gasoline prices, and JD Vance said \"The reason we lost is the war.\" About 89% of voters called the cost of living a major factor. Democratic control effectively halts the White House legislative agenda for two years and opens oversight investigations."
+    },
+    {
+      "numbers": "Semiconductor index **−12.2%** on the week. Nvidia **−8.8%**. Nasdaq in correction territory. Equal-weight S&P **+14.1%** this year versus **+8.7%** for the regular S&P.",
+      "really": "The hardest-hit stocks (memory, storage and AI hardware) were the ones that had run up most. Amazon (+7.9%) and Alphabet (+1.8%) rose, so investors are separating AI spenders with other businesses from pure AI hardware plays. The equal-weight gap shows much of the market is doing fine without the megacaps.",
+      "title": "Thursday's AI selloff: what broke, and what didn't",
+      "watch": "October CPI on **Tue Nov 10**, Cisco and Applied Materials on Nov 12, and **Nvidia's earnings on Nov 17**, the week's real test of the AI spending story.",
+      "what": "On Nov 5 the S&P 500 fell 4.4%, the Nasdaq 5.5% and the Dow 3.4%, the steepest one-day drop since April 4, 2025. Every S&P sector fell. Markets bounced only slightly on Friday.",
+      "why": "The fear is that AI infrastructure spending is running ahead of the revenue that would justify it. Even AMD, which beat forecasts and raised its outlook, fell 11% on the week."
+    },
+    {
+      "numbers": "Brent fell **about 16%** on the week per Reuters (OilPrice.com says 13%). It settled at **$98.32** Friday and traded near $96–97 Monday. JPMorgan sees the global oil surplus widening from 1.1 to 1.4 million barrels a day.",
+      "really": "Prices are falling on hope, not on a signed deal. Tanker incidents continued over the weekend, and a widely shared report of an \"$8 billion Hormuz deal\" has not been confirmed. UBS and Saxo both describe the drop as driven by peace hopes rather than concrete progress.",
+      "title": "Oil's biggest weekly drop since 2020",
+      "watch": "The outcome of the Qatar meeting, any further tanker attacks or Houthi strikes on Saudi facilities, and whether Brent finds a floor around **$90–95** (Equiti's view if de-escalation holds).",
+      "what": "Qatar is mediating a plan to lift the US blockade of Iranian ports in exchange for Iran reopening the Strait of Hormuz. Qatar's prime minister was due at the White House on Monday. Trump told CNN a return to war is \"highly unlikely\" if talks progress, adding: \"It depends on whether or not they sign a very strong agreement.\"",
+      "why": "Before the war began on Feb 28, about **20%** of the world's oil and LNG shipments passed through Hormuz. Every headline about a deal moves prices, gasoline costs and inflation expectations."
+    },
+    {
+      "angle": "This one runs straight through your Grid & Iron list. GE Vernova, Siemens Energy and Mitsubishi Heavy are the turbine makers with sold-out order books, so delivery slots and pricing are good coffee-chat material. NextEra and AES sit on the developer side of the same squeeze.",
+      "numbers": "Global turbine orders top **100 GW** against **60–70 GW** of yearly manufacturing capacity (Wood Mackenzie). US delivery averages about **6 years**. Used units sell for about $1.3–1.7M per MW versus $2–2.5M new (Aurora). Jefferies puts US data-center demand at about **17 GW** this year, possibly tripling by 2028.",
+      "really": "Gas is the bridge fuel for AI because it is the fastest firm power available, and buyers are paying a premium for time. That creates friction elsewhere. xAI's turbines in Mississippi face an emissions challenge, and Virginia now makes new large-load customers commit to **14 years** of payments from 2027.",
+      "title": "AI's power crunch moves to turbines, used jet engines and grid auctions",
+      "watch": "Air permits and emissions fights, PJM's next capacity auction, and whether the new Congress moves on making data centers pay for their own grid costs.",
+      "what": "Anthropic agreed to spend $3.4 billion on 1.7 GW of gas generators by taking over orders that OnePWR Solutions had already placed with Caterpillar. Separately, Reuters reported that data-center builders are buying used turbines and converting retired jet engines because new ones take years to arrive.",
+      "why": "Speed to power is now the bottleneck for AI. Whoever already holds equipment slots can build sooner, and the cost of new capacity is landing on ordinary customers' bills through grid auctions."
+    }
+  ],
+  "headline": "Democrats swept the midterms, AI stocks had their worst day since the 2025 tariff crash, and oil posted its steepest weekly drop since 2020 on hopes of an Iran deal.",
+  "learn": {
+    "paras": [
+      "**PJM** runs the power grid for all or part of 13 states plus Washington, D.C. Besides paying for electricity as it is used, PJM runs a **capacity auction** that pays power plants, about three years ahead, simply to be available when demand peaks.",
+      "The auction works like any market. PJM forecasts how much power it will need at peak, and plants bid to supply it. If the forecast rises faster than new supply, the clearing price rises, and **every plant that clears gets that higher price**, not just the new ones.",
+      "That is why data-center forecasts matter so much. When forecast demand jumps, the price rises for all capacity, and the cost flows into every customer's bill. The market monitor's $5.7 billion figure is its estimate of how much of the latest auction came from data-center growth alone. It also explains why states like Virginia are creating separate rate classes and long-term commitments for very large new customers."
+    ],
+    "title": "What a capacity auction is, and why data centers raise its price"
+  },
+  "note": "Election results are CBS projections as of Nov 4–7; some races were still uncalled. Market figures come from weekly market wraps and may differ slightly by source. Claims by Iran's Revolutionary Guard, the Houthis and Trump are labelled as claims. A personal summary, not investment advice.",
+  "number": 1,
+  "other": [
+    "**AppLovin** jumped 71% on the week after beating forecasts and raising its outlook.",
+    "**Central banks are still hiking:** the Bank of England raised rates to 4.00%, and Australia's central bank raised to 4.85%, citing AI-related investment among several factors.",
+    "**Deb Haaland** was elected governor of New Mexico, the first Native American woman to lead a US state.",
+    "An **MIT working paper** estimated that data-center entry raised residential electricity rates by 2.1% (2010–2024 data). Another study found a small average decrease, so the evidence is mixed.",
+    "**Energy stocks** fell 12% on the week with oil but remain the best S&P sector this year, up about 40%.",
+    "**Constellation and NRG** report earnings this week. The bond market is closed Wednesday for Veterans Day."
+  ],
+  "published": "Nov 9, 2026",
+  "remember": {
+    "names": [
+      "**James Talarico**: beat Ken Paxton for Texas Senate",
+      "**Monitoring Analytics**: PJM's independent market monitor",
+      "**Texas Railroad Commission**: the state's oil and gas regulator, now with a Democratic win"
+    ],
+    "numbers": [
+      "**165,000** jobs added in October, nearly three times what was expected",
+      "**~16%** Brent's weekly drop, the steepest since 2020 (Reuters)",
+      "**1.7 GW / $3.4B** Anthropic's gas generator deal"
+    ],
+    "questions": [
+      "If gas turbines are sold out until about 2030, does that give GE Vernova and Siemens Energy pricing power, and how long does it last?",
+      "If oil keeps falling but jobs stay strong, does the Fed still hike in December?"
+    ]
+  },
+  "skim": [
+    {
+      "body": "Democrats flipped more than 40 Republican seats. CBS puts them on pace for about **256 seats**. Hakeem Jeffries is running for speaker, and Mike Johnson will not seek the Republican leader post.",
+      "head": "Democrats take the House",
+      "topic": "Politics"
+    },
+    {
+      "body": "Democrats hold **at least 54 seats**, with Alaska and Mississippi still uncalled as of Nov 4. James Talarico beat Ken Paxton in Texas, the first Democratic Texas Senate win since 1988.",
+      "head": "Democrats take the Senate too",
+      "topic": "Politics"
+    },
+    {
+      "body": "Democrat Jon Rosenthal won a seat on the **Texas Railroad Commission**, which regulates the state's oil and gas industry. It is the first Democratic win in that race since 1990. Gina Hinojosa also beat Gov. Greg Abbott.",
+      "head": "Texas flips its oil and gas regulator",
+      "topic": "Energy"
+    },
+    {
+      "body": "The S&P 500 fell **2.7%** to 7,376.86 and the Nasdaq **3.4%** to 24,579.42, its fourth straight weekly loss. The Dow lost 0.9%. The VIX fear gauge jumped from about 17 to 28 on Thursday.",
+      "head": "Worst week for stocks in months",
+      "topic": "Markets"
+    },
+    {
+      "body": "Nvidia fell **8.8%** on the week and lost more than $440 billion in value on Thursday alone. Memory and storage names fell hardest: Micron −22%, Marvell −28%, Western Digital −28%.",
+      "head": "Chips take the hit",
+      "topic": "Markets"
+    },
+    {
+      "body": "The US added **165,000 jobs** in October against about 59,000 expected. Unemployment dipped to 4.1% and wages rose 3.1% from a year earlier.",
+      "head": "A surprise jobs boom",
+      "topic": "Economy"
+    },
+    {
+      "body": "After the jobs report, futures priced a roughly **three-in-four chance** that the Fed raises rates again in December (CME FedWatch via CNBC).",
+      "head": "December hike odds above 75%",
+      "topic": "Economy"
+    },
+    {
+      "body": "Brent settled at **$98.32** on Friday, its first close under $100 since early October, then slipped toward $96–97 on Monday morning.",
+      "head": "Brent drops below $100",
+      "topic": "Energy"
+    },
+    {
+      "body": "Iran's Revolutionary Guard said three tankers exploded and caught fire on Sunday after using \"unauthorised\" routes. The Houthis claimed an attack on Aramco sites in Riyadh. Both are claims, not independently confirmed.",
+      "head": "Hormuz is still dangerous",
+      "topic": "Geopolitics"
+    },
+    {
+      "body": "Anthropic agreed to spend **$3.4 billion** to take over a Texas firm's existing Caterpillar generator orders, skipping years-long waits (Tom's Hardware, citing Reuters).",
+      "head": "Anthropic buys 1.7 GW of gas generators",
+      "topic": "AI power"
+    },
+    {
+      "body": "PJM's market monitor estimates forecast data-center demand added **$5.7 billion** to the roughly $16.4 billion capacity auction for 2028–29. It is a model estimate, not a measured bill impact.",
+      "head": "Data centers added $5.7B to a grid auction",
+      "topic": "AI power"
+    },
+    {
+      "body": "Gold rose about **4.6%** to near $4,080. Bitcoin slipped to about $75,900 and is down 13% this year.",
+      "head": "Safe havens up, crypto down",
+      "topic": "Markets"
+    }
+  ],
+  "sources": [
+    {
+      "label": "CBS News: House results",
+      "url": "https://www.cbsnews.com/live-updates/house-election-results-2026/"
+    },
+    {
+      "label": "CBS News: Election Day",
+      "url": "https://www.cbsnews.com/live-updates/election-day-2026-midterms/"
+    },
+    {
+      "label": "STL.News weekly update",
+      "url": "https://www.stl.news/stock-market-weekly-update-november-6-2026/"
+    },
+    {
+      "label": "The Glass Desk weekly review",
+      "url": "https://theglassdesk.substack.com/p/weekly-market-review-nov-6-2026"
+    },
+    {
+      "label": "Open Outcry weekly wrap",
+      "url": "https://openoutcrytrade.substack.com/p/weekly-market-wrap-up-and-look-ahead-ecf"
+    },
+    {
+      "label": "The National: oil",
+      "url": "https://www.thenationalnews.com/business/energy/2026/11/09/oil-edges-lower-as-trump-plays-down-prospect-of-new-us-attacks-on-iran/"
+    },
+    {
+      "label": "Reuters via Insurance Journal",
+      "url": "https://www.insurancejournal.com/news/international/2026/11/09/892091.htm"
+    },
+    {
+      "label": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-New-Attacks-on-Iran.html"
+    },
+    {
+      "label": "Tom's Hardware: Anthropic generators",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/anthropic-skips-six-year-waitlist-with-massive-usd3-4-billion-gas-turbine-generator-deal-firm-takes-over-onepwrs-orders-secures-1-7gw-of-capacity-to-power-ai-data-centers"
+    },
+    {
+      "label": "Reuters via BOE Report: used turbines",
+      "url": "https://boereport.com/2026/11/09/ai-power-rush-sends-data-centres-hunting-for-used-turbines-and-jet-engines/"
+    },
+    {
+      "label": "Dataconomy: PJM auction",
+      "url": "https://dataconomy.com/2026/11/09/ai-data-center-forecasts-add-57-billion-to-us-power/"
+    }
+  ],
+  "top3": [
+    "**Democrats won both chambers of Congress on Nov 3.** CBS projects 251–268 House seats and at least 54 Senate seats, including a Texas Senate seat and the Texas governorship.",
+    "**Thursday was brutal for AI stocks.** The S&P 500 fell 4.4% and the Nasdaq 5.5% in one day, the steepest drop since April 2025. Chip stocks lost more than 12% on the week.",
+    "**Oil fell about 16% on the week (Reuters)** as Qatar-mediated talks raised hopes of reopening the Strait of Hormuz. Trump said a return to war is \"highly unlikely\" while talks progress."
+  ],
+  "weekLabel": "Week of Nov 2–8, 2026"
+}

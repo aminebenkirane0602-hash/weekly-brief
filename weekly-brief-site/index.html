@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Weekly Brief</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column under a slim masthead; the issue is a single long read, the archive is a ledger of weeks. */
+:root{
+  --bg:#eef1f4; --paper:#fbfcfd; --ink:#132030; --soft:#45546a; --faint:#7a879a; --rule:#d5dce5;
+  --accent:#2347b8; --accent-soft:#e2e8f8; --signal:#b4540c; --signal-soft:#f6e9dd;
+  --f-display:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0d131b; --paper:#121a24; --ink:#e4e9f0; --soft:#a9b4c3; --faint:#738097; --rule:#243041;
+  --accent:#8aa4ff; --accent-soft:#1a2547; --signal:#f0a35e; --signal-soft:#33230f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0d131b; --paper:#121a24; --ink:#e4e9f0; --soft:#a9b4c3; --faint:#738097; --rule:#243041;
+  --accent:#8aa4ff; --accent-soft:#1a2547; --signal:#f0a35e; --signal-soft:#33230f; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+a{color:var(--accent);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+b{font-weight:600;color:var(--ink)}
+.gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.col{max-width:760px;margin:0 auto}
+
+/* masthead */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
+.top .col{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px}
+.brand{font-family:var(--f-display);font-weight:800;font-size:19px;letter-spacing:-.01em;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:9px}
+.brand svg{flex:none}
+.nav{display:flex;gap:4px}
+.nav a{font-family:var(--f-display);font-weight:500;font-size:14.5px;color:var(--soft);text-decoration:none;padding:6px 10px;border-radius:6px}
+.nav a:hover{color:var(--ink);background:var(--bg)}
+.nav a[aria-current="page"]{color:var(--accent);background:var(--accent-soft)}
+
+main{padding-block:36px 72px}
+.state{color:var(--soft);font-family:var(--f-display);padding:40px 0}
+
+/* issue header */
+.dateline{font-family:var(--f-mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);display:flex;flex-wrap:wrap;gap:6px 16px}
+.dateline .no{color:var(--signal)}
+h1{font-family:var(--f-display);font-weight:700;font-size:clamp(26px,4.4vw,36px);line-height:1.18;letter-spacing:-.015em;margin:14px 0 26px;text-wrap:balance}
+.meter{display:flex;gap:3px;margin:0 0 26px}
+.meter i{height:4px;flex:1;background:var(--rule);border-radius:2px}
+.meter i.on{background:var(--signal)}
+
+.top3{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:20px 22px}
+.label{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);margin:0 0 12px}
+.top3 ol{margin:0;padding-left:22px;display:grid;gap:10px}
+.top3 li{line-height:1.55}
+.top3 li::marker{font-family:var(--f-mono);color:var(--signal);font-size:14px}
+
+h2{font-family:var(--f-display);font-weight:700;font-size:23px;letter-spacing:-.01em;margin:58px 0 4px;text-wrap:balance}
+.sub{font-size:15px;color:var(--faint);margin:0 0 18px;font-style:italic}
+
+.skim{display:grid;border-top:1px solid var(--rule)}
+.skim article{padding:15px 0;border-bottom:1px solid var(--rule)}
+.skim h3{font-family:var(--f-display);font-weight:700;font-size:16.5px;margin:0 0 4px;line-height:1.3}
+.skim p{margin:0;color:var(--soft);font-size:16px}
+.tag{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin-right:8px;vertical-align:1px}
+
+.dive{padding:6px 0 6px;margin-top:30px}
+.dive + .dive{border-top:1px solid var(--rule);padding-top:30px}
+.dive h3{font-family:var(--f-display);font-weight:700;font-size:20.5px;line-height:1.25;margin:0 0 12px;text-wrap:balance}
+.dive dl{margin:0;display:grid;gap:12px}
+.dive dt{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--signal)}
+.dive dd{margin:2px 0 0;color:var(--soft)}
+.dive dd.angle{background:var(--accent-soft);color:var(--ink);padding:10px 14px;border-radius:8px;font-size:16px}
+.dive dt.angle{color:var(--accent)}
+
+.other{margin:0;padding-left:20px;display:grid;gap:9px;color:var(--soft)}
+
+.learn{background:var(--signal-soft);border-radius:12px;padding:24px 26px;margin-top:6px}
+.learn h3{font-family:var(--f-display);font-weight:700;font-size:20px;margin:0 0 10px}
+.learn p{margin:0 0 12px}
+.learn p:last-child{margin:0}
+
+.remember{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media (max-width:680px){.remember{grid-template-columns:1fr}}
+.remember ul{margin:0;padding-left:18px;display:grid;gap:9px;font-size:15.5px;color:var(--soft)}
+
+.sources{margin-top:60px;padding-top:18px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--faint)}
+.sources ul{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px;font-family:var(--f-mono);font-size:12px}
+.sources a{color:var(--soft)}
+.sources p{margin:12px 0 0}
+
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:34px;font-family:var(--f-display);font-size:15px}
+.pager a{text-decoration:none;max-width:48%}
+.pager small{display:block;font-family:var(--f-mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--faint)}
+
+/* archive */
+.arch{display:grid;border-top:1px solid var(--rule);margin-top:18px}
+.arch a{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 16px;padding:18px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:inherit}
+.arch a:hover h3{color:var(--accent)}
+.arch .n{font-family:var(--f-mono);font-size:22px;color:var(--signal);font-variant-numeric:tabular-nums;line-height:1.2}
+.arch h3{font-family:var(--f-display);font-weight:700;font-size:17px;line-height:1.3;margin:0}
+.arch p{margin:4px 0 0;font-family:var(--f-mono);font-size:12px;color:var(--faint);letter-spacing:.04em}
+
+.about{margin-top:44px;display:grid;gap:12px;color:var(--soft);font-size:15.5px}
+.about h2{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--f-mono);font-size:12px;padding:4px 9px;border-radius:999px;background:var(--paper);border:1px solid var(--rule);color:var(--ink)}
+.edit{display:grid;gap:8px;margin-top:6px}
+.edit textarea{font:inherit;font-family:var(--f-mono);font-size:13px;width:100%;min-height:120px;padding:10px;border-radius:8px;border:1px solid var(--rule);background:var(--paper);color:var(--ink)}
+.btn{font-family:var(--f-display);font-weight:500;font-size:14.5px;border-radius:7px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);padding:7px 14px;cursor:pointer;justify-self:start}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.msg{font-family:var(--f-mono);font-size:12px;color:var(--faint)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+</head><body>
+<header class="top gut"><div class="col">
+  <a class="brand" href="#latest"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="11" width="3" height="8" rx="1" fill="var(--rule)"/><rect x="6" y="7" width="3" height="12" rx="1" fill="var(--soft)"/><rect x="11" y="3" width="3" height="16" rx="1" fill="var(--accent)"/><rect x="16" y="1" width="3" height="18" rx="1" fill="var(--signal)"/></svg>The Weekly Brief</a>
+  <nav class="nav" aria-label="Sections"><a href="#latest" id="navLatest">Latest</a><a href="#archive" id="navArchive">Archive</a></nav>
+</div></header>
+
+<main class="gut"><div class="col" id="view">
+  <p class="state">Loading this week's issue…</p>
+</div></main>
+
+<script>
+(function(){
+  var issues = [];      // newest first
+  var settings = null;  // {topics:[...]}
+  var userNs = null, dbNs = null;
+  var view = document.getElementById('view');
+
+  function el(tag, cls, text){ var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
+  // Renders **bold** spans safely; everything else stays plain text.
+  function rich(tag, cls, text){
+    var e = el(tag, cls); var parts = String(text||'').split(/\*\*(.+?)\*\*/g);
+    parts.forEach(function(p,i){ if(i%2){ var b=document.createElement('b'); b.textContent=p; e.appendChild(b);} else if(p){ e.appendChild(document.createTextNode(p)); } });
+    return e;
+  }
+  function pad(n){ return String(n).padStart(2,'0'); }
+  function arr(x){ return Array.isArray(x)?x:[]; }
+  function safeUrl(u){ return /^https?:\/\//i.test(u||'') ? u : null; }
+
+  function route(){
+    var h = (location.hash||'').slice(1);
+    document.getElementById('navLatest').removeAttribute('aria-current');
+    document.getElementById('navArchive').removeAttribute('aria-current');
+    if(h==='archive'){ document.getElementById('navArchive').setAttribute('aria-current','page'); return renderArchive(); }
+    var target = null;
+    if(h.indexOf('issue-')===0){ var id=h.slice(6); target = issues.find(function(x){return x.id===id;}); }
+    if(!target){ target = issues[0]; document.getElementById('navLatest').setAttribute('aria-current','page'); }
+    renderIssue(target);
+  }
+
+  function empty(msg){
+    view.replaceChildren();
+    var p = el('p','state', msg); view.appendChild(p);
+  }
+
+  function renderIssue(d){
+    if(!d){ return empty(dbNs===false ? 'Sign in to claude.ai to read The Weekly Brief.' : 'No issues yet.'); }
+    window.scrollTo(0,0);
+    var f = view; f.replaceChildren();
+    var dl = el('div','dateline');
+    dl.appendChild(el('span','no','Issue '+pad(d.number||0)));
+    dl.appendChild(el('span',null,d.weekLabel||''));
+    if(d.published) dl.appendChild(el('span',null,'Published '+d.published));
+    f.appendChild(dl);
+    f.appendChild(el('h1',null,d.headline||''));
+
+    if(arr(d.top3).length){
+      var t = el('section','top3'); t.appendChild(el('p','label','Top 3 to remember'));
+      var ol = el('ol'); d.top3.forEach(function(x){ ol.appendChild(rich('li',null,x)); }); t.appendChild(ol); f.appendChild(t);
+    }
+    if(arr(d.skim).length){
+      f.appendChild(el('h2',null,'The 5-minute skim'));
+      f.appendChild(el('p','sub', d.skim.length+' things from the week, in the time it takes to finish a coffee.'));
+      var s = el('div','skim');
+      d.skim.forEach(function(x){ var a=el('article'); var h=el('h3'); if(x.topic){ h.appendChild(el('span','tag',x.topic)); } h.appendChild(document.createTextNode(x.head||'')); a.appendChild(h); a.appendChild(rich('p',null,x.body)); s.appendChild(a); });
+      f.appendChild(s);
+    }
+    if(arr(d.dives).length){
+      f.appendChild(el('h2',null,'Deeper dives'));
+      f.appendChild(el('p','sub','The stories worth the extra few minutes.'));
+      d.dives.forEach(function(x){
+        var a = el('article','dive'); a.appendChild(el('h3',null,x.title||''));
+        var list = el('dl');
+        [['What happened',x.what],['Why it matters',x.why],['The numbers',x.numbers],["What's really going on",x.really],['What to watch',x.watch]].forEach(function(p){
+          if(!p[1]) return; var w=el('div'); w.appendChild(el('dt',null,p[0])); w.appendChild(rich('dd',null,p[1])); list.appendChild(w);
+        });
+        if(x.angle){ var w=el('div'); w.appendChild(el('dt','angle','For your search')); w.appendChild(rich('dd','angle',x.angle)); list.appendChild(w); }
+        a.appendChild(list); f.appendChild(a);
+      });
+    }
+    if(arr(d.other).length){
+      f.appendChild(el('h2',null,'Also worth knowing'));
+      var ul = el('ul','other'); d.other.forEach(function(x){ ul.appendChild(rich('li',null,x)); }); f.appendChild(ul);
+    }
+    if(d.learn && d.learn.title){
+      f.appendChild(el('h2',null,'One thing worth learning'));
+      var l = el('section','learn'); l.appendChild(el('h3',null,d.learn.title));
+      arr(d.learn.paras).forEach(function(p){ l.appendChild(rich('p',null,p)); }); f.appendChild(l);
+    }
+    if(d.remember){
+      f.appendChild(el('h2',null,'Remember these'));
+      var g = el('div','remember');
+      [['3 numbers',d.remember.numbers],['3 names',d.remember.names],['2 smart questions',d.remember.questions]].forEach(function(c){
+        var col = el('div'); col.appendChild(el('p','label',c[0])); var u=el('ul'); arr(c[1]).forEach(function(x){ u.appendChild(rich('li',null,x)); }); col.appendChild(u); g.appendChild(col);
+      });
+      f.appendChild(g);
+    }
+    var src = el('footer','sources'); src.appendChild(el('span','label','Sources'));
+    var su = el('ul'); arr(d.sources).forEach(function(x){ var li=el('li'); var u=safeUrl(x.url); if(u){ var a=el('a',null,x.label||u); a.href=u; a.target='_blank'; a.rel='noopener'; li.appendChild(a);} else li.textContent=x.label||''; su.appendChild(li); });
+    src.appendChild(su);
+    src.appendChild(el('p',null, d.note || 'Company claims, analyst estimates and unverified reports are labelled as such. A personal summary, not investment advice.'));
+    f.appendChild(src);
+
+    var i = issues.indexOf(d), pg = el('nav','pager'); pg.setAttribute('aria-label','Other issues');
+    var older = issues[i+1], newer = issues[i-1];
+    pg.appendChild(older ? link(older,'← Older') : el('span'));
+    pg.appendChild(newer ? link(newer,'Newer →') : el('span'));
+    f.appendChild(pg);
+  }
+  function link(d,lab){ var a=el('a'); a.href='#issue-'+d.id; a.appendChild(el('small',null,lab)); a.appendChild(document.createTextNode('Issue '+pad(d.number||0)+' · '+(d.weekLabel||''))); if(lab.indexOf('Newer')===0) a.style.textAlign='right'; return a; }
+
+  function renderArchive(){
+    window.scrollTo(0,0);
+    var f = view; f.replaceChildren();
+    f.appendChild(el('div','dateline','Archive'));
+    f.appendChild(el('h1',null,'Every issue, newest first'));
+    if(!issues.length){ f.appendChild(el('p','state','No issues yet.')); }
+    var list = el('div','arch');
+    issues.forEach(function(d){ var a=el('a'); a.href='#issue-'+d.id; a.appendChild(el('span','n',pad(d.number||0))); var w=el('div'); w.appendChild(el('h3',null,d.headline||'')); w.appendChild(el('p',null,(d.weekLabel||'')+(d.published?' · published '+d.published:''))); a.appendChild(w); list.appendChild(a); });
+    f.appendChild(list);
+    renderAbout(f);
+  }
+
+  function renderAbout(f){
+    var s = el('section','about');
+    s.appendChild(el('h2',null,'What each issue covers'));
+    s.appendChild(el('p',null,'A new issue is researched, written and published here every Sunday evening (Eastern). Coverage follows these priorities, in order:'));
+    var topics = settings && arr(settings.topics).length ? settings.topics : [];
+    var c = el('div','chips'); topics.forEach(function(t){ c.appendChild(el('span','chip',t)); });
+    if(!topics.length) c.appendChild(el('span','msg','No topic list saved yet.'));
+    s.appendChild(c);
+    f.appendChild(s);
+    if(false){
+      Promise.resolve(userNs.canEdit()).then(function(ok){
+        if(!ok) return;
+        var box = el('div','edit'); var lab = el('label','label','Edit topics, one per line'); lab.htmlFor='topicsBox';
+        var ta = el('textarea'); ta.id='topicsBox'; ta.value = topics.join('\n');
+        var row = el('div','row'); var btn = el('button','btn pri','Save topics'); btn.type='button'; var msg = el('span','msg');
+        btn.addEventListener('click', function(){
+          var list = ta.value.split('\n').map(function(x){return x.trim();}).filter(Boolean).slice(0,20);
+          btn.disabled = true; msg.textContent='Saving…';
+          dbNs.doc('meta/settings').set({topics:list, updated:new Date().toISOString().slice(0,10)}).then(function(){ msg.textContent='Saved. The next issue will follow this list.'; })
+            .catch(function(e){ msg.textContent = (e && e.code==='invalid_argument') ? 'Only editors can change topics.' : 'Could not save. Try again in a moment.'; })
+            .finally(function(){ btn.disabled=false; });
+        });
+        row.appendChild(btn); row.appendChild(msg);
+        box.appendChild(lab); box.appendChild(ta); box.appendChild(row); s.appendChild(box);
+      });
+    }
+  }
+
+  window.addEventListener('hashchange', route);
+
+  fetch('issues.json',{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(list){
+    issues = list; route();
+  }).catch(function(){ empty('The issues could not load right now. Reload the page to try again.'); });
+})();
+</script>
+
+</body></html>
